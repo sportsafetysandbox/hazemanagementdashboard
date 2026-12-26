@@ -1,7 +1,7 @@
 {
   "result": "error",
-  "html_bytes": 193660,
+  "html_bytes": 193763,
   "imgs": [],
-  "attempted_at": "2026-12-26T18:32:04+08:00",
+  "attempted_at": "2026-12-26T18:47:03+08:00",
   "error": "PSI gauge image not found on the page (layout may have changed)"
 }
